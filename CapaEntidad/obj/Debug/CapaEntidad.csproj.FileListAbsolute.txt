@@ -1,0 +1,9 @@
+C:\Users\mende\source\repos\CapaPresentación\CapaEntidad\bin\Debug\CapaEntidad.dll
+C:\Users\mende\source\repos\CapaPresentación\CapaEntidad\bin\Debug\CapaEntidad.pdb
+C:\Users\mende\source\repos\CapaPresentación\CapaEntidad\bin\Debug\System.Data.SqlClient.dll
+C:\Users\mende\source\repos\CapaPresentación\CapaEntidad\bin\Debug\System.Data.SqlClient.xml
+C:\Users\mende\source\repos\CapaPresentación\CapaEntidad\obj\Debug\CapaEntidad.csproj.AssemblyReference.cache
+C:\Users\mende\source\repos\CapaPresentación\CapaEntidad\obj\Debug\CapaEntidad.csproj.CoreCompileInputs.cache
+C:\Users\mende\source\repos\CapaPresentación\CapaEntidad\obj\Debug\CapaEntidad.csproj.CopyComplete
+C:\Users\mende\source\repos\CapaPresentación\CapaEntidad\obj\Debug\CapaEntidad.dll
+C:\Users\mende\source\repos\CapaPresentación\CapaEntidad\obj\Debug\CapaEntidad.pdb

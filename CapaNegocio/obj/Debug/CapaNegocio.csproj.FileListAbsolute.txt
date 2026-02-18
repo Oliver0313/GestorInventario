@@ -1,0 +1,9 @@
+C:\Users\mende\source\repos\CapaPresentación\CapaNegocio\bin\Debug\CapaNegocio.dll
+C:\Users\mende\source\repos\CapaPresentación\CapaNegocio\bin\Debug\CapaNegocio.pdb
+C:\Users\mende\source\repos\CapaPresentación\CapaNegocio\bin\Debug\CapaDatos.dll
+C:\Users\mende\source\repos\CapaPresentación\CapaNegocio\bin\Debug\CapaDatos.pdb
+C:\Users\mende\source\repos\CapaPresentación\CapaNegocio\obj\Debug\CapaNegocio.csproj.AssemblyReference.cache
+C:\Users\mende\source\repos\CapaPresentación\CapaNegocio\obj\Debug\CapaNegocio.csproj.CoreCompileInputs.cache
+C:\Users\mende\source\repos\CapaPresentación\CapaNegocio\obj\Debug\CapaNegocio.csproj.CopyComplete
+C:\Users\mende\source\repos\CapaPresentación\CapaNegocio\obj\Debug\CapaNegocio.dll
+C:\Users\mende\source\repos\CapaPresentación\CapaNegocio\obj\Debug\CapaNegocio.pdb

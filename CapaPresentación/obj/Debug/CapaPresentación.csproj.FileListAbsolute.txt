@@ -1,0 +1,63 @@
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\bin\Debug\CapaPresentación.exe.config
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\bin\Debug\CapaPresentación.exe
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\bin\Debug\CapaPresentación.pdb
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.AssemblyReference.cache
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.SuggestedBindingRedirects.cache
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Properties.Resources.resources
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.GenerateResource.cache
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.CoreCompileInputs.cache
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.exe
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.pdb
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Login.resources
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\bin\Debug\CapaNegocio.dll
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\bin\Debug\CapaDatos.dll
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\bin\Debug\CapaNegocio.pdb
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\bin\Debug\CapaDatos.pdb
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.CopyComplete
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.GestorInventario.resources
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Usuarios.resources
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Inventario.resources
+C:\Users\mende\source\repos\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Ventas.resources
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaPresentación.exe.config
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaPresentación.exe
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaPresentación.pdb
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaNegocio.dll
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaDatos.dll
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaNegocio.pdb
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaDatos.pdb
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.AssemblyReference.cache
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.SuggestedBindingRedirects.cache
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.GestorInventario.resources
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Inventario.resources
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Login.resources
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Properties.Resources.resources
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Usuarios.resources
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Ventas.resources
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.GenerateResource.cache
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.CoreCompileInputs.cache
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.CopyComplete
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.exe
+C:\Users\mende\Desktop\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.pdb
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaPresentación.exe.config
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaPresentación.exe
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaPresentación.pdb
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaNegocio.dll
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaDatos.dll
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaNegocio.pdb
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\bin\Debug\CapaDatos.pdb
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.AssemblyReference.cache
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.SuggestedBindingRedirects.cache
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.GestorInventario.resources
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Inventario.resources
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Login.resources
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Properties.Resources.resources
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Usuarios.resources
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.Ventas.resources
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.GenerateResource.cache
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.CoreCompileInputs.cache
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.csproj.CopyComplete
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.exe
+C:\Users\mende\Desktop\Mis cosas\Gestor de Inventario - Oliver Taveras\CapaPresentación\CapaPresentación\obj\Debug\CapaPresentación.pdb
